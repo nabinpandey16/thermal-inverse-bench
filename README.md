@@ -113,7 +113,7 @@ R. R. Rosales, MIT, *Short notes on separation of variables*.
 
 ## Provenance
 
-Initial implementation and documentation were prepared with AI assistance.
-The experiment and tests were executed during preparation. Independently
-reproduce, review and extend the analysis before claiming personal research
-contributions or using it as evidence of independent work.
+I used ChatGPT to help develop the initial implementation and documentation.
+The experiment and tests were run during development. The code, results and
+test instructions are available for anyone interested in reproducing or
+extending the benchmark.
